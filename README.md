@@ -4,7 +4,7 @@
 
 [**Live demo ↗**](https://liquidglasskit.ru/) · [Components](https://liquidglasskit.ru/components) · [npm](https://www.npmjs.com/package/@vgusev/liquidglasskit) · [For agents](https://liquidglasskit.ru/llms.txt)
 
-[![Liquid Glass Kit: dark analytics, light finance and interactive glass controls](assets/liquid-glass-showcase.gif)](https://liquidglasskit.ru/)
+[![Liquid Glass Kit: lamp login, checkout motion and finance workspace](assets/liquid-glass-interactions.gif)](https://liquidglasskit.ru/)
 
 110 components in the live catalog · React 18.2 / 19 · TypeScript · Free MIT core · Beta
 
@@ -12,12 +12,17 @@ Built by [Vladislav Gusev](https://github.com/vmgusev). This is the public produ
 
 ## See it in motion
 
-| Aurora · analytics | Pearl · finance | Glass controls |
+| Film | Interaction | Try it live |
 | --- | --- | --- |
-| [Watch the film](assets/aurora.mp4) | [Watch the film](assets/pearl.mp4) | [Watch the film](assets/controls.mp4) |
-| Dark glass, charts and layered surfaces | A light material treatment with financial demo data | Switches, sliders and component states |
+| [Lamp login](assets/lamp-v4.mp4) | Pull the cord, reveal the form | [Open demo](https://liquidglasskit.ru/examples/lamp-login) |
+| [Checkout motion](assets/checkout-v4.mp4) | A button transforms into a confirmation | [Open demo](https://liquidglasskit.ru/examples/checkout-animation) |
+| [Search flight](assets/search-v4.mp4) | Open, type and reveal a collection | [Open demo](https://liquidglasskit.ru/examples/search-flight) |
+| [Upload interaction](assets/upload-v4.mp4) | File selection, progress and completion states | [Open demo](https://liquidglasskit.ru/examples/upload-animation) |
+| [Finance workspace](assets/finance-v4.mp4) | A complete layout with responsive navigation | [Open demo](https://liquidglasskit.ru/examples/finance-kit-dashboard) |
 
-These films use real kit components with illustrative data and editorial animation. They are product showcases, not recordings of production customers or a promise of built-in dashboard animation.
+Latest motion series · December 7, 2026 · Five 30-second films. The header focuses on the interfaces; full films include the workspace compositions and installation CTA.
+
+These films use real kit components with illustrative data and editorial animation. They are frame-controlled adaptations and product showcases, not recordings of production customers or a promise of built-in dashboard animation. Login, checkout, upload and finance scenes illustrate UI behavior, not backend authentication, payment, file transfer or banking services.
 
 **Try the working examples:** [Glass dashboard](https://liquidglasskit.ru/examples/glass-dashboard) · [Finance workspace](https://liquidglasskit.ru/examples/finance-kit-dashboard).
 
