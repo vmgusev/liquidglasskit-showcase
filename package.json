@@ -1,0 +1,11 @@
+{
+  "name": "liquidglasskit-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node scripts/smoke.mjs" },
+  "dependencies": {
+    "@vgusev/liquidglasskit": "0.1.0-beta.20",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
